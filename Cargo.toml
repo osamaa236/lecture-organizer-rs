@@ -1,0 +1,19 @@
+[package]
+name = "lecture-organizer"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "منظم المحاضرات — a zero-dependency Rust CLI to scan, classify, search, de-duplicate, rename, report on, and back up lecture files (Arabic + English)"
+authors = ["Osama Onour"]
+readme = "README.md"
+keywords = ["lectures", "organizer", "cli", "arabic", "education"]
+categories = ["command-line-utilities"]
+
+# Zero external crates: standard library only.
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
